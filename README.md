@@ -48,9 +48,7 @@ Final class distribution:
 - <=50K: 37,113 records
 - >50K: 11,681 records
 
-### C. GitHub Repository Link
-
-Repository Link: [ADD YOUR GITHUB REPOSITORY URL HERE]
+### C. GitHub Repository 
 
 Repository contains:
 - Complete source notebook
@@ -142,17 +140,7 @@ Logistic Regression achieved the highest AUC and precision.
 The accuracy difference between Random Forest and
 Logistic Regression is negligible.
 
-### Execution Instructions
 
-1. Clone or download this repository.
-2. Install the required dependencies:
-
-   pip install -r requirements.txt
-
-3. Open the Google Colab notebook or Jupyter Notebook.
-4. Execute the notebook cells sequentially.
-5. The notebook downloads the UCI Adult Income Dataset
-   and performs preprocessing, model training and evaluation.
 
 ### Project Files
 
