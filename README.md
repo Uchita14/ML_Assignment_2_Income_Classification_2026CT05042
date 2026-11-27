@@ -48,7 +48,7 @@ Final class distribution:
 - <=50K: 37,113 records
 - >50K: 11,681 records
 
-### C. GitHub Repository 
+### C. GitHub Repository [ https://github.com/Uchita14/ML_Assignment_2_Income_Classification_2026CT05042]
 
 Repository contains:
 - Complete source notebook
@@ -58,6 +58,7 @@ Repository contains:
 - Saved trained model files
 - Model comparison results
 - Performance visualization
+- Trained Model Files (Decision Tree, KNN and Random Forest): Github Release link -  https://github.com/Uchita14/ML_Assignment_2_Income_Classification_2026CT05042/releases/tag/v1
 
 ### D. Models Used and Evaluation
 
